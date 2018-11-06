@@ -36,3 +36,24 @@ add_filter('candy_set_product_qty_field', function(){
    return 'product-qty'; // changes the product post type to 'product-qty'
 });
 ```
+### Orders
+Required customer fields can be modified by using the candy_customer_fields filter. Default value is:
+```php
+['customer_email', 'customer_name']
+```
+
+```php
+add_filter('candy_customer_fields', function(){
+   return ['customer_name', 'customer_email', 'customer_lname'];
+});
+```
+The same can be done for the required order fields using candy_order_fields. Default is:
+```php
+['shipping_address', 'shipping_address_1', 'shipping_address_2', 'shipping_postcode']
+```
+
+```php
+add_filter('candy_order_fields', function(){
+   return ['shipping_address', 'shipping_address_1', 'shipping_address_2', 'shipping_postcode', 'country'];
+});
+```
