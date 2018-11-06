@@ -16,3 +16,23 @@ add_filter('candy_shipping_cost', function(){
 });
 ``` 
 BETA note: we will be adding dynamic shipping rates soon!
+
+### Product Filters
+The product post type can be changed using the candy_set_product_post_type filter. Default value is post
+```php
+add_filter('candy_set_product_post_type', function(){
+   return 'products'; // changes the product post type to 'products'
+});
+```
+The product price field can be changed using the candy_set_product_price_field filter. Default value is price.
+```php
+add_filter('candy_set_product_price_field', function(){
+   return 'product-price'; // changes the product post type to 'product-price'
+});
+```
+The product qty field can be changed using the candy_set_product_qty_field filter. Default value is price.
+```php
+add_filter('candy_set_product_qty_field', function(){
+   return 'product-qty'; // changes the product post type to 'product-qty'
+});
+```
