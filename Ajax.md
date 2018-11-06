@@ -20,3 +20,11 @@ Get the cart
 curl wp-admin/admin-ajax.php?\
     &action=candy_get_cart
 ```
+### Response
+```json
+{
+    "status" : "ok",
+    "message" : "response message",
+    "data" : []
+}
+```
